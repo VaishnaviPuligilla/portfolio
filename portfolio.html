@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaishnavi Puligilla | UX Designer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Fixed Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <button class="nav-btn about-btn">About</button>
+                <button class="nav-btn contact-btn">Contact</button>
+            </div>
+            <div class="nav-right">
+                <span class="ux-title">UX Designer</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay">
+            <div class="overlay-image"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">Vaishnavi Puligilla</h1>
+            <p class="hero-subtitle">I turn clicks into experiences and screens into stories.</p>
+        </div>
+        <div class="scroll-indicator" id="scrollDown">
+            <span>See my work</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Modal -->
+    <div class="modal" id="aboutModal">
+        <div class="modal-box">
+            <span class="close">&times;</span>
+            <h2>About Me</h2>
+            <p>I'm Vaishnavi Puligilla, a UX-focused UI designer who enjoys turning complex problems into clear, intuitive digital experiences. I care deeply about how users think, feel, and interact with products, and I design with both usability and aesthetics in mind—especially for web-based experiences.</p>
+            <p>I'm skilled in designing user-centered websites and interfaces, building thoughtful design systems, and translating ideas into clean, functional designs. I enjoy working across the design process—from understanding user needs and defining flows to crafting polished UI and interactions for the web.</p>
+            <p>I'm always eager to learn, iterate, and improve, and I value feedback as a key part of creating meaningful, impactful, and accessible digital experiences.</p>
+        </div>
+    </div>
+
+    <!-- Contact Modal -->
+    <div class="modal" id="contactModal">
+        <div class="modal-box">
+            <span class="close">&times;</span>
+            <h2>Contact</h2>
+            <p>Email: <a href="mailto:vaishnavi12puligilla@gmail.com">vaishnavi12puligilla@gmail.com</a></p>
+        </div>
+    </div>
+
+    <!-- Case Study 1 -->
+    <section class="case-study" id="work">
+        <div class="case-container">
+            <div class="case-image">
+                <img src="images/page2.png" alt="Gemini AI Case Study" onerror="this.src='https://via.placeholder.com/600x400/2d2d2d/ffffff?text=Gemini+AI+Case+Study'">
+            </div>
+            <div class="case-content">
+                <h2>Case Study 1: Gemini AI – Contextual Personalization</h2>
+                <p>Transforming generic AI greetings into personalized, high-retention user experiences by intelligently reusing previous session context.</p>
+                <button class="btn-primary" id="viewCase1">Read More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Study 2 -->
+    <section class="case-study case-study-2">
+        <div class="case-container reverse">
+            <div class="case-content">
+                <h2>Google Maps – UX Improvement Concepts</h2>
+                <p>Enhancing the Where Is My Train feature with user-centered improvements for better travel experience.</p>
+                <button class="btn-primary" id="viewCase2">Read More</button>
+            </div>
+            <div class="case-image">
+                <img src="images/page3.jpg" alt="Google Maps Case Study" onerror="this.src='https://via.placeholder.com/600x400/2d2d2d/ffffff?text=Google+Maps+Case+Study'">
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Study 1 Detail -->
+    <div class="case-detail" id="case1Detail">
+        <div class="detail-header">
+            <button class="back-btn" id="backBtn1">
+                <i class="fas fa-arrow-left"></i>
+            </button>
+            <div class="detail-nav">
+                <button class="nav-btn about-btn">About</button>
+                <button class="nav-btn contact-btn">Contact</button>
+                <span class="ux-title">UX Designer</span>
+            </div>
+        </div>
+        
+        <div class="detail-content">
+            <h1>Case Study 1: Gemini AI – Contextual Personalization</h1>
+            
+            <!-- Slideshow -->
+            <div class="slideshow">
+                <div class="slides">
+                    <!-- Slide 1 -->
+                    <div class="slide active">
+                        <div class="slide-background" style="background-image: url('images/slide1.jpg');"></div>
+                        <div class="slide-overlay"></div>
+                        <div class="slide-text">
+                            <h2><i class="fas fa-bullseye"></i> Project Goal</h2>
+                            <div class="slide-points">
+                                <p class="slide-point">Transform generic AI greetings into personalized, high-retention experiences</p>
+                                <p class="slide-point">Intelligently reuse previous session context</p>
+                                <p class="slide-point">Reduce user cognitive load significantly</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 2 -->
+                    <div class="slide">
+                        <div class="slide-background" style="background-image: url('images/slide2.jpg');"></div>
+                        <div class="slide-overlay"></div>
+                        <div class="slide-text">
+                            <h2><i class="fas fa-star"></i> Introduction</h2>
+                            <h3>From "Hello" to "Let's Continue": Elevating Gemini's Anticipatory Design</h3>
+                            <div class="slide-points">
+                                <p class="slide-point">Evolve Gemini from reactive to anticipatory AI partner</p>
+                                <p class="slide-point">Leverage Previous Session Context for smoother re-entry</p>
+                                <p class="slide-point">Help users resume tasks faster and feel understood</p>
+                                <p class="slide-point">Focus on subtle, respectful personalization</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 3 -->
+                    <div class="slide">
+                        <div class="slide-background" style="background-image: url('images/slide2.jpg');"></div>
+                        <div class="slide-overlay"></div>
+                        <div class="slide-text">
+                            <h2><i class="fas fa-exclamation-triangle"></i> The Existing Problem</h2>
+                            <h3>The "Cold Start" Experience</h3>
+                            <div class="slide-points">
+                                <p class="slide-point">Generic greetings ignore recent user activity</p>
+                                <p class="slide-point">Messages like "How can I help you?" lack context</p>
+                            </div>
+                            <h3>User Friction Points</h3>
+                            <div class="slide-points">
+                                <p class="slide-point">Users must scroll through previous chats manually</p>
+                                <p class="slide-point">Re-enter prompts from memory causing frustration</p>
+                                <p class="slide-point">Increased cognitive effort breaks user flow</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 4 -->
+                    <div class="slide">
+                        <div class="slide-background" style="background-image: url('images/slide4.png');"></div>
+                        <div class="slide-overlay"></div>
+                        <div class="slide-text">
+                            <h2><i class="fas fa-chart-line"></i> Missed Engagement Opportunity</h2>
+                            <div class="slide-points">
+                                <p class="slide-point">Apps like Zomato & Spotify successfully re-engage users</p>
+                                <p class="slide-point">Gemini misses guiding users back to ongoing workflows</p>
+                                <p class="slide-point">Reduces repeat engagement and session depth</p>
+                                <p class="slide-point">Lack of continuity affects user retention</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 5 -->
+                    <div class="slide">
+                        <div class="slide-background" style="background-image: url('images/slide5.avif');"></div>
+                        <div class="slide-overlay"></div>
+                        <div class="slide-text">
+                            <h2><i class="fas fa-lightbulb"></i> The Proposed Solution</h2>
+                            <h3>Smart "Re-Entry" Prompts</h3>
+                            <div class="slide-points">
+                                <p class="slide-point">Replace generic greetings with context-aware prompts</p>
+                                <p class="slide-point">Example: "Continue your Linear Algebra session?"</p>
+                                <p class="slide-point">Acknowledge past activity clearly</p>
+                                <p class="slide-point">Offer clear next actions to reduce decision fatigue</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 6 -->
+                    <div class="slide">
+                        <div class="slide-background" style="background-image: url('images/slide6.png');"></div>
+                        <div class="slide-overlay"></div>
+                        <div class="slide-text">
+                            <h2><i class="fas fa-user-check"></i> User Control & Features</h2>
+                            <div class="slide-points">
+                                <p class="slide-point">Users can dismiss or ignore suggestions</p>
+                                <p class="slide-point">Not forced into continuation paths</p>
+                                <p class="slide-point">Always retain full control over actions</p>
+                                <p class="slide-point">Recent Activity card shows last topic & time</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 7 -->
+                    <div class="slide">
+                        <div class="slide-background" style="background-image: url('images/slide5.avif');"></div>
+                        <div class="slide-overlay"></div>
+                        <div class="slide-text">
+                            <h2><i class="fas fa-chart-bar"></i> User Experience Enhancements</h2>
+                            <div class="slide-points">
+                                <p class="slide-point">Save 2–3 clicks per session</p>
+                                <p class="slide-point">Reduce mental effort recalling previous prompts</p>
+                                <p class="slide-point">Save time restarting complex tasks</p>
+                                <p class="slide-point">Encourage longer, more meaningful sessions</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 8 -->
+                    <div class="slide">
+                        <div class="slide-background" style="background-image: url('images/slide5.avif');"></div>
+                        <div class="slide-overlay"></div>
+                        <div class="slide-text">
+                            <h2><i class="fas fa-users"></i> Target Users & Impact</h2>
+                            <h3>Students</h3>
+                            <div class="slide-points">
+                                <p class="slide-point">Frequently return to same subjects</p>
+                                <p class="slide-point">Work in short, repeated sessions</p>
+                                <p class="slide-point">Benefit from continuity in learning</p>
+                            </div>
+                            <h3>Power Users</h3>
+                            <div class="slide-points">
+                                <p class="slide-point">Juggle multiple complex workflows</p>
+                                <p class="slide-point">Need fast re-entry without losing momentum</p>
+                                <p class="slide-point">Value efficiency in task resumption</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slide-controls">
+                    <button class="slide-nav prev-slide"><i class="fas fa-chevron-left"></i></button>
+                    <div class="slide-dots">
+                        <span class="dot active" data-slide="0"></span>
+                        <span class="dot" data-slide="1"></span>
+                        <span class="dot" data-slide="2"></span>
+                        <span class="dot" data-slide="3"></span>
+                        <span class="dot" data-slide="4"></span>
+                        <span class="dot" data-slide="5"></span>
+                        <span class="dot" data-slide="6"></span>
+                        <span class="dot" data-slide="7"></span>
+                    </div>
+                    <button class="slide-nav next-slide"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Case Study 2 Detail -->
+    <div class="case-detail" id="case2Detail">
+        <div class="detail-header">
+            <button class="back-btn" id="backBtn2">
+                <i class="fas fa-arrow-left"></i>
+            </button>
+            <div class="detail-nav">
+                <button class="nav-btn about-btn">About</button>
+                <button class="nav-btn contact-btn">Contact</button>
+                <span class="ux-title">UX Designer</span>
+            </div>
+        </div>
+        
+        <div class="detail-content">
+            <h1>Google Maps – UX Improvement Concepts</h1>
+            
+            <div class="map-section">
+                <div class="map-visual">
+                    <!-- Map Background -->
+                    <div class="map-bg" style="background-image: url('images/page4.avif');"></div>
+                    
+                    <!-- Interactive Icons -->
+                    <div class="map-icon" style="top: 20%; left: 25%;" data-target="info1">
+                        <i class="fas fa-ruler-combined"></i>
+                    </div>
+                    <div class="map-icon" style="top: 35%; left: 50%;" data-target="info2">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <div class="map-icon" style="top: 55%; left: 35%;" data-target="info3">
+                        <i class="fas fa-map-signs"></i>
+                    </div>
+                    <div class="map-icon" style="top: 25%; left: 70%;" data-target="info4">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <div class="map-icon" style="top: 50%; left: 15%;" data-target="info5">
+                        <i class="fas fa-search-location"></i>
+                    </div>
+                    <div class="map-icon" style="top: 70%; left: 65%;" data-target="info6">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                </div>
+                <div class="map-title">
+                    <h3>Google Maps – Where Is My Train</h3>
+                    <p>UX Issues & Proposed Improvements (6)</p>
+                </div>
+            </div>
+
+            <!-- Info Boxes -->
+            <div class="info-box" id="info1">
+                <div class="info-header">
+                    <h3><i class="fas fa-ruler-combined"></i> 1. Missing Total Journey Distance</h3>
+                    <button class="close-info">&times;</button>
+                </div>
+                <div class="info-content">
+                    <div class="problem-solution">
+                        <div class="problem">
+                            <h4><i class="fas fa-exclamation-circle"></i> Issue</h4>
+                            <p>In Where Is My Train, only the train name/number, delay status, and distance to the next station are shown. The total remaining journey distance is not visible, making it hard for users to understand overall progress.</p>
+                        </div>
+                        <div class="solution">
+                            <h4><i class="fas fa-check-circle"></i> Solution</h4>
+                            <p>Display the total distance remaining to the destination alongside the next-station distance to give users better journey awareness.</p>
+                        </div>
+                    </div>
+                    <div class="info-image">
+                        <img src="images/whereismytrain3.jpeg" alt="Distance tracking solution">
+                        <p class="image-caption">Proposed distance tracker interface</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-box" id="info2">
+                <div class="info-header">
+                    <h3><i class="fas fa-utensils"></i> 2. No Nearby Food Options for Train Passengers</h3>
+                    <button class="close-info">&times;</button>
+                </div>
+                <div class="info-content">
+                    <div class="problem-solution">
+                        <div class="problem">
+                            <h4><i class="fas fa-exclamation-circle"></i> Issue</h4>
+                            <p>Where Is My Train does not show nearby food or restaurant options relevant to the train's current or upcoming stations. Passengers often switch to platforms like IRCTC Food on Track or Swiggy for this need.</p>
+                        </div>
+                        <div class="solution">
+                            <h4><i class="fas fa-check-circle"></i> Solution</h4>
+                            <p>Integrate basic food availability information such as nearby restaurants or delivery services around upcoming stations within Where Is My Train.</p>
+                        </div>
+                    </div>
+                    <div class="info-image">
+                        <img src="images/whereismytrain2.jpeg" alt="Amenities solution">
+                        <p class="image-caption">Food options integration concept</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-box" id="info3">
+                <div class="info-header">
+                    <h3><i class="fas fa-map-signs"></i> 3. Source & Destination Not Clearly Defined</h3>
+                    <button class="close-info">&times;</button>
+                </div>
+                <div class="info-content">
+                    <div class="problem-solution">
+                        <div class="problem">
+                            <h4><i class="fas fa-exclamation-circle"></i> Issue</h4>
+                            <p>Where Is My Train does not clearly ask or confirm the user's source and destination, even though this information is critical for understanding the journey.</p>
+                        </div>
+                        <div class="solution">
+                            <h4><i class="fas fa-check-circle"></i> Solution</h4>
+                            <p>Explicitly take source and destination inputs from the user and highlight them throughout the Where Is My Train experience.</p>
+                        </div>
+                    </div>
+                    <div class="info-image">
+                        <img src="images/whereismytrain2.jpeg" alt="Journey planning">
+                        <p class="image-caption">Source & destination input interface</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-box" id="info4">
+                <div class="info-header">
+                    <h3><i class="fas fa-map-marked-alt"></i> 4. Confusing "View on Google Maps" Experience</h3>
+                    <button class="close-info">&times;</button>
+                </div>
+                <div class="info-content">
+                    <div class="problem-solution">
+                        <div class="problem">
+                            <h4><i class="fas fa-exclamation-circle"></i> Issue</h4>
+                            <p>When clicking "View on Google Maps" from Where Is My Train, multiple city names appear, making it difficult for users—especially in unfamiliar locations—to identify the train's exact position.</p>
+                        </div>
+                        <div class="solution">
+                            <h4><i class="fas fa-check-circle"></i> Solution</h4>
+                            <p>Use a clear location marker or train icon with the current station name emphasized, reducing visual confusion and improving clarity.</p>
+                        </div>
+                    </div>
+                    <div class="info-image">
+                        <img src="images/whereismytrain4.jpeg" alt="Map navigation">
+                        <p class="image-caption">Improved map view interface</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-box" id="info5">
+                <div class="info-header">
+                    <h3><i class="fas fa-search-location"></i> 5. No Destination Arrival Notification</h3>
+                    <button class="close-info">&times;</button>
+                </div>
+                <div class="info-content">
+                    <div class="problem-solution">
+                        <div class="problem">
+                            <h4><i class="fas fa-exclamation-circle"></i> Issue</h4>
+                            <p>Where Is My Train lacks a clear notification or reminder when the train is approaching or reaching the destination station.</p>
+                        </div>
+                        <div class="solution">
+                            <h4><i class="fas fa-check-circle"></i> Solution</h4>
+                            <p>Add a destination-arrival notification within Google Maps / Where Is My Train to help users prepare in advance.</p>
+                        </div>
+                    </div>
+                    <div class="info-image">
+                        <img src="images/icon4.png " alt="Notifications">
+                        <p class="image-caption">Destination notification interface</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-box" id="info6">
+                <div class="info-header">
+                    <h3><i class="fas fa-user-circle"></i> 6. Limited Avatars Reduce UI Engagement</h3>
+                    <button class="close-info">&times;</button>
+                </div>
+                <div class="info-content">
+                    <div class="problem-solution">
+                        <div class="problem">
+                            <h4><i class="fas fa-exclamation-circle"></i> Issue</h4>
+                            <p>Google Maps currently offers very limited avatars (mainly cars and trucks), which makes the Where Is My Train experience feel less interactive.</p>
+                        </div>
+                        <div class="solution">
+                            <h4><i class="fas fa-check-circle"></i> Solution</h4>
+                            <p>Introduce more avatar variations, including train-related or journey-themed visuals, to enhance UI engagement and personalization.</p>
+                        </div>
+                    </div>
+                    <div class="info-image">
+                        <img src="images/icon6.jpeg" alt="Transport avatars">
+                        <p class="image-caption">Enhanced avatar options</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-envelope"></i> Contact</h3>
+                <p><a href="mailto:vaishnavi12puligilla@gmail.com">vaishnavi12puligilla@gmail.com</a></p>
+            </div>
+            <div class="footer-section">
+                <a href="https://www.linkedin.com/in/vaishnavi-puligilla-f4/" target="_blank" class="linkedin">
+                    <i class="fab fa-linkedin"></i> Connect on LinkedIn
+                </a>
+            </div>
+        </div>
+        <p class="copyright">© 2024 Vaishnavi Puligilla. All rights reserved.</p>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
